@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.RHM" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#1D4ED8</item>
+        <item name="colorPrimaryDark">#0B1F3A</item>
+        <item name="colorAccent">#1D4ED8</item>
+        <item name="android:statusBarColor">#0B1F3A</item>
+    </style>
+</resources>
